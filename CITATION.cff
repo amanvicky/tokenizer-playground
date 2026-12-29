@@ -1,0 +1,11 @@
+cff-version: 1.2.0
+message: "If you use tokenizer-playground in your research or work, please cite it as below."
+title: "tokenizer-playground"
+authors:
+  - family-names: "Elugam"
+    given-names: "Aman"
+    alias: "amanvicky"
+repository-code: "https://github.com/amanvicky/tokenizer-playground"
+url: "https://github.com/amanvicky/tokenizer-playground"
+abstract: "A browser playground showing a byte-level BPE tokenizer chopping text into pieces, live."
+license: MIT
